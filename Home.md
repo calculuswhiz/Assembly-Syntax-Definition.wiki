@@ -12,3 +12,4 @@ x86/GAS resources for your reading pleasure:
 * [Hexadecimal opcodes](http://ref.x86asm.net/coder32.html)
 * [Intel Manual Volume 2](http://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-software-developer-instruction-set-reference-manual-325383.pdf) I recommend you download this. It's 1495 pages long.
 * [Smallest possible ELF](http://www.muppetlabs.com/~breadbox/software/tiny/teensy.html)
+* [Flat binary output with GAS](http://stackoverflow.com/questions/6828631/plain-binaries-with-gnu-assembler)
