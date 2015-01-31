@@ -12,7 +12,6 @@ This is the greatest git wiki page of All Time
 * [Hexadecimal opcodes](http://ref.x86asm.net/coder32.html)
 * [Relatively detailed list of instructions] (http://www.felixcloutier.com/x86/) This is where I got most of the instructions from.
 * [Intel Manuals](http://www.intel.com/content/www/us/en/processors/architectures-software-developer-manuals.html)
-* [Intel Manual Volume 2](http://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-software-developer-instruction-set-reference-manual-325383.pdf) I recommend you download this. It's 1495 pages long.
 
 **"High-level" programming:**
 * [Inline assembly](http://www.ibiblio.org/gferg/ldp/GCC-Inline-Assembly-HOWTO.html)
