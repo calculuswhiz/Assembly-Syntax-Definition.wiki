@@ -2,7 +2,7 @@ Welcome to the Assembly-Syntax-Definition wiki!
 
 This is the greatest git wiki page of All Time
 
-x86/GAS resources for your reading pleasure:
+**x86/GAS resources for your reading pleasure:**
 * [Wikipedia's list of instructions](http://en.wikipedia.org/wiki/X86_instruction_listings)
 * [GNU's as manual](https://sourceware.org/binutils/docs/as/)
 * [Wikibooks basic guide to syntax](http://en.wikibooks.org/wiki/X86_Assembly)
@@ -14,10 +14,10 @@ x86/GAS resources for your reading pleasure:
 * [Intel Manuals](http://www.intel.com/content/www/us/en/processors/architectures-software-developer-manuals.html)
 * [Intel Manual Volume 2](http://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-software-developer-instruction-set-reference-manual-325383.pdf) I recommend you download this. It's 1495 pages long.
 
-"High-level":
+**"High-level" programming:**
 * [Inline assembly](http://www.ibiblio.org/gferg/ldp/GCC-Inline-Assembly-HOWTO.html)
 * [Programming from the Ground Up](https://courses.engr.illinois.edu/ece391/references/ProgrammingGroundUp-1-0-lettersize.pdf)
 
-Fun stuff:
+**Fun stuff:**
 * [Smallest possible ELF](http://www.muppetlabs.com/~breadbox/software/tiny/teensy.html)
 * [Flat binary output with GAS](http://stackoverflow.com/questions/6828631/plain-binaries-with-gnu-assembler)
