@@ -17,6 +17,9 @@ This is the greatest git wiki page of All Time
 * [Inline assembly](http://www.ibiblio.org/gferg/ldp/GCC-Inline-Assembly-HOWTO.html)
 * [Programming from the Ground Up](https://courses.engr.illinois.edu/ece391/references/ProgrammingGroundUp-1-0-lettersize.pdf)
 
+**Processors:**
+* [cpuinfo flags](http://lxr.free-electrons.com/source/arch/x86/include/asm/cpufeature.h)
+
 **Fun stuff:**
 * [Smallest possible ELF](http://www.muppetlabs.com/~breadbox/software/tiny/teensy.html)
 * [Flat binary output with GAS](http://stackoverflow.com/questions/6828631/plain-binaries-with-gnu-assembler)
