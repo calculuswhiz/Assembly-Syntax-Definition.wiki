@@ -3,8 +3,10 @@ Welcome to the Assembly-Syntax-Definition wiki!
 This is the greatest git wiki page of All Time
 
 **x86/GAS resources for your reading pleasure:**
-* [Wikipedia's list of instructions](http://en.wikipedia.org/wiki/X86_instruction_listings)
+* [Intel Manuals](http://www.intel.com/content/www/us/en/processors/architectures-software-developer-manuals.html) Note: this is probably the only truly "reliable" resource.
 * [GNU's as manual](https://sourceware.org/binutils/docs/as/)
+* [Relatively detailed list of instructions] (http://www.felixcloutier.com/x86/) This is where I got most of the instructions from.
+* [Wikipedia's list of instructions](http://en.wikipedia.org/wiki/X86_instruction_listings)
 * [Wikibooks basic guide to syntax](http://en.wikibooks.org/wiki/X86_Assembly)
 * System Calls:
     * [x86 System Calls](http://docs.cs.up.ac.za/programming/asm/derick_tut/syscalls.html)
@@ -12,8 +14,6 @@ This is the greatest git wiki page of All Time
 * Quick Summary (Opcodes and E/RFLAGS info included):
     * [x86](http://ref.x86asm.net/coder32.html)
     * [x64](http://ref.x86asm.net/coder64.html)
-* [Relatively detailed list of instructions] (http://www.felixcloutier.com/x86/) This is where I got most of the instructions from.
-* [Intel Manuals](http://www.intel.com/content/www/us/en/processors/architectures-software-developer-manuals.html)
 * [mmx instructions](http://softpixel.com/~cwright/programming/simd/mmx.php)
 
 **"High-level" programming:**
