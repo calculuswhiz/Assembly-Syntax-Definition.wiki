@@ -4,7 +4,7 @@ This is the greatest git wiki page of All Time
 
 **x86/GAS resources for your reading pleasure:**
 * [Intel Manuals](http://www.intel.com/content/www/us/en/processors/architectures-software-developer-manuals.html) Note: this is probably the only truly "reliable" resource.
-* [GNU's as manual](https://sourceware.org/binutils/docs/as/)
+* [GNU's assembler Docs](https://sourceware.org/binutils/docs/as/)
 * [Relatively detailed list of instructions] (http://www.felixcloutier.com/x86/) This is where I got most of the instructions from.
 * [Wikipedia's list of instructions](http://en.wikipedia.org/wiki/X86_instruction_listings)
 * [Wikibooks basic guide to syntax](http://en.wikibooks.org/wiki/X86_Assembly)
@@ -15,6 +15,9 @@ This is the greatest git wiki page of All Time
     * [x86](http://ref.x86asm.net/coder32.html)
     * [x64](http://ref.x86asm.net/coder64.html)
 * [mmx instructions](http://softpixel.com/~cwright/programming/simd/mmx.php)
+
+**Other guides:**
+* [Command Line Args for pure assembly](https://www.freebsd.org/doc/en/books/developers-handbook/x86-command-line.html)
 
 **"High-level" programming:**
 * [Inline assembly](http://www.ibiblio.org/gferg/ldp/GCC-Inline-Assembly-HOWTO.html)
