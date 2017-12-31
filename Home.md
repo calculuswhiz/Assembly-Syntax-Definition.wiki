@@ -5,11 +5,11 @@ This is the greatest git wiki page of All Time
 **x86/GAS resources for your reading pleasure:**
 * [Intel Manuals](http://www.intel.com/content/www/us/en/processors/architectures-software-developer-manuals.html) Note: this is probably the only truly "reliable" resource.
 * [GNU's assembler Docs](https://sourceware.org/binutils/docs/as/)
-* [Relatively detailed list of instructions] (http://www.felixcloutier.com/x86/) This is where I got most of the instructions from.
+* [Relatively detailed list of instructions](http://www.felixcloutier.com/x86/) This is where I got most of the instructions from.
 * [Wikipedia's list of instructions](http://en.wikipedia.org/wiki/X86_instruction_listings)
 * [Wikibooks basic guide to syntax](http://en.wikibooks.org/wiki/X86_Assembly)
 * System Calls:
-    * [x86 System Calls](http://docs.cs.up.ac.za/programming/asm/derick_tut/syscalls.html)
+    * [x86 System Calls](https://syscalls.kernelgrok.com/)
     * [x64 System Calls](http://blog.rchapman.org/post/36801038863/linux-system-call-table-for-x86-64)
 * Quick Summary (Opcodes and E/RFLAGS info included):
     * [x86](http://ref.x86asm.net/coder32.html)
